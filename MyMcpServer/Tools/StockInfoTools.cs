@@ -157,9 +157,9 @@ public class StockInfoTools
     }
 
     [McpServerTool]
-    [Description("查詢台灣證券交易所上市或上櫃股票即時報價資訊 (例如: 2330, 00670L.tw, 2317)") ]
+    [Description("查詢台灣證券交易所上市或上櫃股票即時報價資訊 (例如: 2330, 00670L.tw, 5347.tw)") ]
     public async Task<string> GetStockInfo(
-        [Description("股票代號，例如: 2330 (上市), 2317 (鴻海), 00670L.tw (上櫃ETF)")] string symbol)
+        [Description("股票代號，例如: 2330 (上市), 5347 (上櫃), 00670L.tw (ETF)")] string symbol)
     {
         if (string.IsNullOrWhiteSpace(symbol))
         {
