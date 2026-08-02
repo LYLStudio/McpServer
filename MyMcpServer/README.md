@@ -58,6 +58,14 @@ Refer to the VS Code or Visual Studio documentation for more information on conf
 
 Once configured, you can ask Copilot Chat for a random number, for example, `Give me 3 random numbers`. It should prompt you to use the `get_random_number` tool on the `MyMcpServer` MCP server and show you the results.
 
+## 使用說明
+
+- `GetStockInfo` - 查詢台灣證券交易所上市股票即時報價資訊 (例如: 2330, 00670L.tw)
+  - 參數: symbol (股票代號，例如: 2330, 00670L.tw)
+  - 範例: {"symbol": "2330"}
+  - 回傳格式: 公司名稱、成交價、漲跌、成交量、成交金額
+  - 注意事項: 僅查詢 TWSE 上市股票，若查無資料則回應「查無資訊」
+
 ## Publishing to NuGet.org
 
 1. Run `dotnet pack -c Release` to create the NuGet package
