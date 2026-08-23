@@ -240,7 +240,7 @@ public class StockInfoTools
     }
 
     /// <summary>
-    /// 查詢股票資訊（支援 TWSE 和 TPEx API）
+    /// 查詢股票資訊（支援 上市上櫃）
     /// </summary>
     private async Task<string> QueryStockInfo(string exCh)
     {

@@ -208,7 +208,8 @@ async Task RunWithHttp(TransportConfig config)
         });
 
     // 2. 註冊工具到 MCP Server
-    mcpBuilder.WithTools<RandomNumberTools>()
+    mcpBuilder
+        .WithTools<RandomNumberTools>()
         .WithTools<StockInfoTools>();
 
     // 3. 註冊其他服務
